@@ -66,6 +66,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 - [dmarcian](https://dmarcian.com/) – DMARC, SPF, DKIM tools.
 - [OpenDMARC](https://github.com/trusteddomainproject/OpenDMARC) – Open source DMARC filter.
 - [Postmark Spamcheck](https://spamcheck.postmarkapp.com/) – Spam score analyzer.
+- [FairValid](https://fairvalid.com) – Email verification through a web app, API, or authenticated MCP connector, with shared monthly free credits.
 
 ---
 
